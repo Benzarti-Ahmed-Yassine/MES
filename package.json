@@ -1,0 +1,10 @@
+{
+  "name": "livebox-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "npm run build --prefix server && npm run build --prefix client"
+  }
+}
